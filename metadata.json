@@ -1,0 +1,6 @@
+{
+  "name": "Telegram Bot Studio",
+  "description": "A comprehensive studio to build, test, and host Telegram bots with Gemini AI integration, auto-replies, webhooks, and live chat simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
